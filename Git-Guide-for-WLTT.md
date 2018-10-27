@@ -2,7 +2,7 @@
 
 ### 1. Clone源代码
 ```
-git clone https://github.com/XuhengLi/IRIs.git
+git clone https://github.com/XuhengLi/WLTT
 
 cd IRIs
 
