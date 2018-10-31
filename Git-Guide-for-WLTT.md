@@ -4,7 +4,7 @@
 ```
 git clone https://github.com/XuhengLi/WLTT
 
-cd IRIs
+cd WLTT
 
 ## 设置你的local config，和github 保持一致
 git config --local user.name "XuhengLi"
